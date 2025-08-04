@@ -18,3 +18,4 @@ SELECT * FROM ordenes_shopXpress WHERE fecha::date = CURRENT_DATE;
 
 SELECT cliente_id, COUNT(*) AS "Numero de ordenes" FROM ordenes_shopXpress
     GROUP BY cliente_id HAVING COUNT(*) > 1;
+    --hola mundo animal 
